@@ -8,7 +8,7 @@ import Stats from "../Stats/Stats";
 const Hero = () => {
   return (
     <div>
-      <div className="text-center pt-32 pb-20 space-y-6">
+      <div className="text-center pt-20 pb-20 space-y-6">
         <h1 className="md:text-6xl text-2xl font-extrabold leading-tight">
           <span className="text-[#18181B]">We Build</span>
           <br />

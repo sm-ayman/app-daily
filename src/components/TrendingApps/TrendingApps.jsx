@@ -1,11 +1,14 @@
 import React from "react";
-import { Link, useLoaderData } from "react-router";
+import { Link } from "react-router";
 import { IoMdTrendingUp } from "react-icons/io";
 import star from "../../assets/icon-ratings.png";
 import { MdFileDownload } from "react-icons/md";
+import useApp from "../../hooks/useApps";
 
 const TrendingApps = () => {
-  const apps = useLoaderData();
+  const { apps, loading, error } = useApp();
+  console.log(apps);
+  //   const apps = useLoaderData();
   const trendingApps = apps.slice(0, 8);
 
   const formatDownloads = (num) => {
@@ -69,6 +72,7 @@ const TrendingApps = () => {
       {/* Button */}
       <div className="text-center">
         <Link
+          onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
           to={"/apps"}
           className="btn mt-10 text-white bg-gradient-to-r from-[#632EE3] to-[#9F62F2] 
           hover:scale-105 transform transition duration-300 shadow-md hover:shadow-xl"

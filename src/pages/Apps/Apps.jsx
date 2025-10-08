@@ -1,11 +1,12 @@
 import React from "react";
 import { RiAppsFill } from "react-icons/ri";
-import { useLoaderData } from "react-router";
 import star from "../../assets/icon-ratings.png";
 import { MdFileDownload } from "react-icons/md";
+import useApp from "../../hooks/useApps";
 
 const Apps = () => {
-  const allApps = useLoaderData();
+  // const allApps = useLoaderData();
+  const { apps, loading, error } = useApp();
 
   const formatDownloads = (num) => {
     if (num >= 1_000_000) return (num / 1_000_000).toFixed(1) + "M";
@@ -31,7 +32,7 @@ const Apps = () => {
       {/* Top Section — Search + Count */}
       <div className="flex flex-col md:flex-row justify-between items-center gap-4 md:gap-0 my-5">
         <h3 className="text-sm md:text-lg font-bold underline text-center md:text-left">
-          (<span>{allApps.length}</span>) Apps Found
+          (<span>{apps.length}</span>) Apps Found
         </h3>
 
         <label className="flex items-center gap-2 border-2 border-purple-500 rounded-full px-4 py-2 w-full md:w-72 focus-within:ring-2 focus-within:ring-purple-400 transition-all duration-300">
@@ -62,7 +63,7 @@ const Apps = () => {
 
       {/* App Cards */}
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 cursor-pointer">
-        {allApps.map((app) => (
+        {apps.map((app) => (
           <div
             key={app.id}
             className="bg-base-100 shadow-lg rounded-2xl overflow-hidden 
