@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { useParams } from "react-router";
 import useApp from "../../hooks/useApps";
 import { MdFileDownload } from "react-icons/md";
@@ -15,6 +15,7 @@ import {
   Tooltip,
   CartesianGrid,
 } from "recharts";
+import { addToAppDB, getStoredApps } from "../../utility/addToDB";
 
 const AppDetails = () => {
   const { id } = useParams();
@@ -33,14 +34,21 @@ const AppDetails = () => {
     }
   };
 
+  useEffect(() => {
+    const installedApps = getStoredApps();
+    if (installedApps.includes(app?.id)) {
+      setIsInstalled(true);
+    }
+  }, [app]);
+
   const installBtnHandler = (app) => {
     toast.success(`${app.title} Installed Successfully!`, {
       position: "top-center",
       autoClose: 3000,
       theme: "light",
     });
-
     setIsInstalled(true);
+    addToAppDB(app.id);
   };
 
   if (!app) return <AppNotFoundError />;
