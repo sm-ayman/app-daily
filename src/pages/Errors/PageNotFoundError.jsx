@@ -9,10 +9,9 @@ const PageNotFoundError = () => {
         <img src={pageError} alt="" className="h-80" />
       </div>
       <div className="text-center my-5">
-        <h1 className="text-2xl font-semibold">OPPS!! APP NOT FOUND</h1>
+        <h1 className="text-2xl font-semibold">OPPS!! PAGE NOT FOUND</h1>
         <p className="text-gray-500">
-          The App you are requesting is not found on our system. please try
-          another apps
+          The page you are looking for is not available.
         </p>
       </div>
       <div className="text-center">
