@@ -3,7 +3,6 @@ import { Link } from "react-router";
 import googlePlay from "../../assets/playstore.png";
 import appStore from "../../assets/appstore.png";
 import heroImg from "../../assets/hero.png";
-import { FaDownload, FaStar, FaAppStore } from "react-icons/fa";
 import Stats from "../Stats/Stats";
 
 const Hero = () => {

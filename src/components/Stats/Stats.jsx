@@ -31,8 +31,8 @@ const Stats = () => {
           Trusted by Millions, Built for You
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 md:gap-16">
-          {stats.map((stat, idx) => (
-            <div key={idx} className="flex flex-col items-center space-y-2">
+          {stats.map((stat, i) => (
+            <div key={i} className="flex flex-col items-center space-y-2">
               <p className="text-white/90 font-semibold">{stat.title}</p>
               <div className="flex items-center gap-2 text-2xl md:text-3xl font-extrabold">
                 <span>{stat.value}</span>
