@@ -42,6 +42,6 @@ To run App Daily locally:
 
 ## Developer
 
-- **Name**: Sultan Mohammad Ayman  
-- **Portfolio / GitHub**: [https://github.com/sm-ayman](https://github.com/sm-ayman)  
+- **Name**: Sultan Md. Ayman  
+- **GitHub**: [https://github.com/sm-ayman](https://github.com/sm-ayman)  
 - **Email**: sultanmdayman@gmail.com
