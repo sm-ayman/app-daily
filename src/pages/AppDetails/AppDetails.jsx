@@ -44,7 +44,7 @@ const AppDetails = () => {
   const installBtnHandler = (app) => {
     toast.success(`${app.title} Installed Successfully!`, {
       position: "top-center",
-      autoClose: 3000,
+      autoClose: 1000,
       theme: "light",
     });
     setIsInstalled(true);

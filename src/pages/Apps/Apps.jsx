@@ -24,6 +24,10 @@ const Apps = () => {
     return num.toString();
   };
 
+  const handleSearch = (e) => {
+    setSearch(e.target.value);
+  };
+
   if (loading) return <LoadingSpinner></LoadingSpinner>;
   if (error) return <AppNotFoundError />;
   return (
@@ -65,7 +69,7 @@ const Apps = () => {
             </g>
           </svg>
           <input
-            onChange={(e) => setSearch(e.target.value)}
+            onChange={handleSearch}
             value={search}
             type="search"
             required

@@ -4,6 +4,8 @@ import useApp from "../../hooks/useApps";
 import starIcon from "../../assets/icon-ratings.png";
 import { MdFileDownload } from "react-icons/md";
 import LoadingSpinner from "../../components/LoadingSpinner/LoadingSpinner";
+import { ToastContainer, toast } from "react-toastify";
+
 const Installation = () => {
   const { apps, loading } = useApp();
   const [installedAppId, setInstalledAppId] = useState(getStoredApps());
@@ -23,6 +25,10 @@ const Installation = () => {
   const handleUninstallBtn = (id) => {
     // console.log(id);
     removeFromAppDB(id);
+    toast.error(`App Uninstalled!`, {
+      position: "top-center",
+      autoClose: 1000,
+    });
     setInstalledAppId((prev) => prev.filter((appId) => appId !== id));
   };
 
@@ -30,6 +36,7 @@ const Installation = () => {
 
   return (
     <div className="md:px-15 px-2">
+      <ToastContainer />
       <div className="text-center my-10 flex flex-col gap-3">
         <h1 className="text-2xl flex items-center gap-2 justify-center">
           <span className="text-[#392F5A] font-bold text-xl md:text-2xl">
