@@ -25,7 +25,7 @@ const Apps = () => {
   };
 
   if (loading) return <LoadingSpinner></LoadingSpinner>;
-
+  if (error) return <AppNotFoundError />;
   return (
     <div className="px-5 md:px-10">
       {/* Header */}

@@ -5,6 +5,7 @@ import Apps from "../pages/Apps/Apps";
 import AppDetails from "../pages/AppDetails/AppDetails";
 import AppNotFoundError from "../pages/Errors/AppNotFoundError";
 import PageNotFoundError from "../pages/Errors/PageNotFoundError";
+import Installation from "../pages/Installation/Installation";
 
 export const router = createBrowserRouter([
   {
@@ -23,6 +24,10 @@ export const router = createBrowserRouter([
       {
         path: "/appDetails/:id",
         Component: AppDetails,
+      },
+      {
+        path: "/installation",
+        Component: Installation,
       },
       {
         path: "/*",
