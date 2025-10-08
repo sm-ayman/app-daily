@@ -4,12 +4,8 @@ import googlePlay from "../../assets/playstore.png";
 import appStore from "../../assets/appstore.png";
 import heroImg from "../../assets/hero.png";
 import Stats from "../Stats/Stats";
-import useApp from "../../hooks/useApps";
-import LoadingSpinner from "../LoadingSpinner/LoadingSpinner";
 
 const Hero = () => {
-  const { loading } = useApp();
-  if (loading) return <LoadingSpinner></LoadingSpinner>;
   return (
     <div>
       <div className="text-center pt-20 pb-20 space-y-6">
