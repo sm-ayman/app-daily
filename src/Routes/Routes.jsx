@@ -20,7 +20,7 @@ export const router = createBrowserRouter([
         Component: Apps,
       },
       {
-        path: "appDetails/:id",
+        path: "/appDetails/:id",
         Component: AppDetails,
       },
     ],

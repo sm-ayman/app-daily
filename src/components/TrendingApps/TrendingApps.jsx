@@ -37,35 +37,38 @@ const TrendingApps = () => {
       </div>
 
       {/* Cards */}
+
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 cursor-pointer">
         {trendingApps.map((trending) => (
-          <div
-            key={trending.id}
-            className="bg-base-100 shadow-lg rounded-2xl overflow-hidden 
+          <Link to={`/appDetails/${trending.id}`}>
+            <div
+              key={trending.id}
+              className="bg-base-100 shadow-lg rounded-2xl overflow-hidden 
             transform transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:shadow-purple-200"
-          >
-            <div className="overflow-hidden">
-              <img
-                src={trending.image}
-                alt={trending.name}
-                className="w-full p-3 rounded-2xl transition-transform duration-700 hover:scale-110"
-              />
-            </div>
-            <div className="p-4">
-              <h2 className="font-semibold text-lg text-gray-800">
-                {trending.title}
-              </h2>
-              <div className="flex justify-between mt-2 text-sm">
-                <span className="bg-green-100 px-2 py-1 rounded flex items-center gap-1 text-green-700 font-medium">
-                  <MdFileDownload /> {formatDownloads(trending.downloads)}
-                </span>
-                <div className="bg-purple-100 px-2 py-1 rounded flex items-center gap-2 text-purple-700 font-medium">
-                  {trending.ratingAvg}
-                  <img src={star} alt="star" className="h-4" />
+            >
+              <div className="overflow-hidden">
+                <img
+                  src={trending.image}
+                  alt={trending.name}
+                  className="w-full p-3 rounded-2xl transition-transform duration-700 hover:scale-110"
+                />
+              </div>
+              <div className="p-4">
+                <h2 className="font-semibold text-lg text-gray-800">
+                  {trending.title}
+                </h2>
+                <div className="flex justify-between mt-2 text-sm">
+                  <span className="bg-green-100 px-2 py-1 rounded flex items-center gap-1 text-green-700 font-medium">
+                    <MdFileDownload /> {formatDownloads(trending.downloads)}
+                  </span>
+                  <div className="bg-purple-100 px-2 py-1 rounded flex items-center gap-2 text-purple-700 font-medium">
+                    {trending.ratingAvg}
+                    <img src={star} alt="star" className="h-4" />
+                  </div>
                 </div>
               </div>
             </div>
-          </div>
+          </Link>
         ))}
       </div>
 

@@ -8,7 +8,7 @@ const useApp = () => {
 
   useEffect(() => {
     setLoading(true);
-    axios("/appData.json")
+    axios("../appData.json")
       .then((app) => setApps(app.data))
       .catch((err) => setError(err))
       .finally(() => setLoading(false));
