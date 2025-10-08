@@ -17,7 +17,7 @@ const PageNotFoundError = () => {
       </div>
       <div className="text-center">
         <Link
-          to={"/apps"}
+          to={"/"}
           className="btn  text-white bg-gradient-to-r from-[#632EE3] to-[#9F62F2] 
           hover:scale-105 transform transition duration-300 shadow-md hover:shadow-xl"
         >
