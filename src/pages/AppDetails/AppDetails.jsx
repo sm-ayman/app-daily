@@ -43,8 +43,6 @@ const AppDetails = () => {
     setIsInstalled(true);
   };
 
-  if (!app) return <AppNotFoundError />;
-
   return (
     <div className="max-w-7xl mx-auto p-5 md:p-10 my-5">
       <div className="flex flex-col md:flex-row items-center md:items-start gap-6 md:gap-10 p-6 rounded-2xl shadow-sm">

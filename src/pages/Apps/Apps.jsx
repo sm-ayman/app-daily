@@ -4,6 +4,7 @@ import star from "../../assets/icon-ratings.png";
 import { MdFileDownload } from "react-icons/md";
 import useApp from "../../hooks/useApps";
 import { Link } from "react-router";
+import AppNotFoundError from "../Errors/AppNotFoundError";
 
 const Apps = () => {
   // const allApps = useLoaderData();

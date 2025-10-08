@@ -4,6 +4,8 @@ import Root from "../pages/Root/Root";
 import Home from "../pages/Home/Home";
 import Apps from "../pages/Apps/Apps";
 import AppDetails from "../pages/AppDetails/AppDetails";
+import AppNotFoundError from "../pages/Errors/AppNotFoundError";
+import PageNotFoundError from "../pages/Errors/PageNotFoundError";
 
 export const router = createBrowserRouter([
   {
@@ -22,6 +24,14 @@ export const router = createBrowserRouter([
       {
         path: "/appDetails/:id",
         Component: AppDetails,
+      },
+      {
+        path: "/*",
+        Component: PageNotFoundError,
+      },
+      {
+        path: "/apps/*",
+        Component: AppNotFoundError,
       },
     ],
   },
