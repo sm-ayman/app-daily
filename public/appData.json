@@ -1,0 +1,362 @@
+[
+  {
+    "image": "https://i.ibb.co/zZ0k4Hf/app1.png",
+    "title": "FocusFlow",
+    "companyName": "ZenMind Labs",
+    "id": 1,
+    "description": "Stay focused and manage your daily tasks efficiently with smart reminders.",
+    "size": 54,
+    "reviews": 1289,
+    "ratingAvg": 4.6,
+    "downloads": 250000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 75 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 390 },
+      { "name": "5 star", "count": 604 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/g9tP8pz/app2.png",
+    "title": "FitTrack",
+    "companyName": "ActivePro Inc.",
+    "id": 2,
+    "description": "Track workouts, monitor calories, and set fitness goals with AI support.",
+    "size": 87,
+    "reviews": 2230,
+    "ratingAvg": 4.4,
+    "downloads": 450000,
+    "ratings": [
+      { "name": "1 star", "count": 110 },
+      { "name": "2 star", "count": 140 },
+      { "name": "3 star", "count": 310 },
+      { "name": "4 star", "count": 680 },
+      { "name": "5 star", "count": 990 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/jgNfCz9/app3.png",
+    "title": "NoteCraft",
+    "companyName": "CreativeSoft",
+    "id": 3,
+    "description": "Take beautiful notes with markdown, voice memos, and cloud sync.",
+    "size": 42,
+    "reviews": 987,
+    "ratingAvg": 4.7,
+    "downloads": 190000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 50 },
+      { "name": "3 star", "count": 100 },
+      { "name": "4 star", "count": 250 },
+      { "name": "5 star", "count": 557 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/fkMxj7F/app4.png",
+    "title": "BudgetBuddy",
+    "companyName": "FinGenius",
+    "id": 4,
+    "description": "Easily manage your expenses and analyze spending with charts.",
+    "size": 63,
+    "reviews": 1750,
+    "ratingAvg": 4.3,
+    "downloads": 320000,
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 160 },
+      { "name": "3 star", "count": 310 },
+      { "name": "4 star", "count": 560 },
+      { "name": "5 star", "count": 600 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/LZyR5Tb/app5.png",
+    "title": "SnapEdit",
+    "companyName": "PixelWave Studio",
+    "id": 5,
+    "description": "Edit your photos instantly using AI filters and background removal tools.",
+    "size": 91,
+    "reviews": 3321,
+    "ratingAvg": 4.8,
+    "downloads": 870000,
+    "ratings": [
+      { "name": "1 star", "count": 130 },
+      { "name": "2 star", "count": 170 },
+      { "name": "3 star", "count": 240 },
+      { "name": "4 star", "count": 590 },
+      { "name": "5 star", "count": 2191 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/p4Z4Vdj/app6.png",
+    "title": "LangLeap",
+    "companyName": "EduVerse",
+    "id": 6,
+    "description": "Learn new languages through interactive stories and games.",
+    "size": 70,
+    "reviews": 2789,
+    "ratingAvg": 4.5,
+    "downloads": 640000,
+    "ratings": [
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 150 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 1449 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/TmYpTq1/app7.png",
+    "title": "MealMate",
+    "companyName": "Foodify Co.",
+    "id": 7,
+    "description": "Discover healthy recipes and manage your daily nutrition.",
+    "size": 56,
+    "reviews": 1954,
+    "ratingAvg": 4.2,
+    "downloads": 410000,
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 190 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 650 },
+      { "name": "5 star", "count": 564 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/5GQ0vD1/app8.png",
+    "title": "GamePulse",
+    "companyName": "NextGen Games",
+    "id": 8,
+    "description": "Stay updated with the latest gaming news, trailers, and reviews.",
+    "size": 48,
+    "reviews": 1540,
+    "ratingAvg": 4.1,
+    "downloads": 370000,
+    "ratings": [
+      { "name": "1 star", "count": 210 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 350 },
+      { "name": "4 star", "count": 470 },
+      { "name": "5 star", "count": 310 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/Z8DW3Lf/app9.png",
+    "title": "SleepEase",
+    "companyName": "CalmTech",
+    "id": 9,
+    "description": "Improve your sleep with guided meditation and relaxing soundscapes.",
+    "size": 65,
+    "reviews": 2120,
+    "ratingAvg": 4.7,
+    "downloads": 510000,
+    "ratings": [
+      { "name": "1 star", "count": 70 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 240 },
+      { "name": "4 star", "count": 610 },
+      { "name": "5 star", "count": 1110 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/FXjDjTt/app10.png",
+    "title": "TravelMate",
+    "companyName": "GlobalGo",
+    "id": 10,
+    "description": "Plan and manage your trips with hotel booking and itinerary features.",
+    "size": 98,
+    "reviews": 3450,
+    "ratingAvg": 4.3,
+    "downloads": 970000,
+    "ratings": [
+      { "name": "1 star", "count": 210 },
+      { "name": "2 star", "count": 230 },
+      { "name": "3 star", "count": 390 },
+      { "name": "4 star", "count": 760 },
+      { "name": "5 star", "count": 1860 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/FJgGxQ2/app11.png",
+    "title": "MindSpace",
+    "companyName": "NeuroSoft",
+    "id": 11,
+    "description": "Track moods, reduce stress, and practice mindfulness every day.",
+    "size": 51,
+    "reviews": 1860,
+    "ratingAvg": 4.6,
+    "downloads": 420000,
+    "ratings": [
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 230 },
+      { "name": "4 star", "count": 620 },
+      { "name": "5 star", "count": 820 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/bssK6sf/app12.png",
+    "title": "TaskHero",
+    "companyName": "Prodify",
+    "id": 12,
+    "description": "Gamify your task list and earn points for completing daily goals.",
+    "size": 58,
+    "reviews": 1420,
+    "ratingAvg": 4.4,
+    "downloads": 360000,
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 140 },
+      { "name": "3 star", "count": 280 },
+      { "name": "4 star", "count": 440 },
+      { "name": "5 star", "count": 460 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/j8Lz6d3/app13.png",
+    "title": "StudySync",
+    "companyName": "EduNexa",
+    "id": 13,
+    "description": "Collaborate with classmates, share notes, and prepare for exams together.",
+    "size": 72,
+    "reviews": 1987,
+    "ratingAvg": 4.5,
+    "downloads": 580000,
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 160 },
+      { "name": "3 star", "count": 290 },
+      { "name": "4 star", "count": 540 },
+      { "name": "5 star", "count": 877 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/b7m1K3h/app14.png",
+    "title": "QuickShop",
+    "companyName": "BuySmart",
+    "id": 14,
+    "description": "A smooth online shopping experience with deals and fast delivery.",
+    "size": 82,
+    "reviews": 3250,
+    "ratingAvg": 4.1,
+    "downloads": 850000,
+    "ratings": [
+      { "name": "1 star", "count": 310 },
+      { "name": "2 star", "count": 340 },
+      { "name": "3 star", "count": 480 },
+      { "name": "4 star", "count": 960 },
+      { "name": "5 star", "count": 1160 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/Lx0yHYH/app15.png",
+    "title": "PetPal",
+    "companyName": "FurEver Tech",
+    "id": 15,
+    "description": "Track pet health, vaccinations, and connect with local vets.",
+    "size": 45,
+    "reviews": 890,
+    "ratingAvg": 4.8,
+    "downloads": 220000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 30 },
+      { "name": "3 star", "count": 70 },
+      { "name": "4 star", "count": 220 },
+      { "name": "5 star", "count": 550 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/tPsKnWZ/app16.png",
+    "title": "NewsNow",
+    "companyName": "Global Media",
+    "id": 16,
+    "description": "Breaking news alerts, personalized feeds, and trending global updates.",
+    "size": 67,
+    "reviews": 4120,
+    "ratingAvg": 4.0,
+    "downloads": 1100000,
+    "ratings": [
+      { "name": "1 star", "count": 550 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 830 },
+      { "name": "4 star", "count": 1120 },
+      { "name": "5 star", "count": 1020 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/5cRVB1Q/app17.png",
+    "title": "CodeCamp",
+    "companyName": "DevForge",
+    "id": 17,
+    "description": "Learn coding interactively with live challenges and project building.",
+    "size": 76,
+    "reviews": 1590,
+    "ratingAvg": 4.6,
+    "downloads": 490000,
+    "ratings": [
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 240 },
+      { "name": "4 star", "count": 470 },
+      { "name": "5 star", "count": 670 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/9hnzRzF/app18.png",
+    "title": "HealthPlus",
+    "companyName": "WellCare Inc.",
+    "id": 18,
+    "description": "Monitor your heart rate, steps, and sleep with real-time analytics.",
+    "size": 84,
+    "reviews": 2340,
+    "ratingAvg": 4.5,
+    "downloads": 630000,
+    "ratings": [
+      { "name": "1 star", "count": 130 },
+      { "name": "2 star", "count": 150 },
+      { "name": "3 star", "count": 320 },
+      { "name": "4 star", "count": 610 },
+      { "name": "5 star", "count": 1130 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/JdSdx9P/app19.png",
+    "title": "ChatVerse",
+    "companyName": "Talkify",
+    "id": 19,
+    "description": "Connect with friends globally through chats, calls, and stories.",
+    "size": 92,
+    "reviews": 6250,
+    "ratingAvg": 4.2,
+    "downloads": 1800000,
+    "ratings": [
+      { "name": "1 star", "count": 950 },
+      { "name": "2 star", "count": 880 },
+      { "name": "3 star", "count": 1180 },
+      { "name": "4 star", "count": 1560 },
+      { "name": "5 star", "count": 1680 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co/3N5x6Xy/app20.png",
+    "title": "PhotoVault",
+    "companyName": "SecurePix",
+    "id": 20,
+    "description": "Keep your private photos safe and hidden with biometric lock security.",
+    "size": 59,
+    "reviews": 980,
+    "ratingAvg": 4.6,
+    "downloads": 300000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 280 },
+      { "name": "5 star", "count": 410 }
+    ]
+  }
+]
