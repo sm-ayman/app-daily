@@ -1,16 +1,47 @@
-# React + Vite
+# appDaily
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Live Demo
+Check out the live application here: [https://app-daily.netlify.app/](https://app-daily.netlify.app/)
 
-Currently, two official plugins are available:
+**appDaily** is a modern web application designed to help users discover, manage, and stay updated with their favorite applications. Whether you're looking for productivity tools, entertainment apps, or utilities, App Daily provides a seamless experience to explore and keep track of the apps that matter most to you.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- **App Discovery**: Browse a curated list of applications across various categories.
+- **Search Functionality**: Easily find apps by name or category.
+- **User Reviews & Ratings**: Read user reviews and see average ratings to make informed decisions.
+- **Download Links**: Direct links to app stores for easy installation.
+- **Responsive Design**: Optimized for both desktop and mobile devices.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+- **Frontend**: React.js
+- **State Management**: React Hooks (`useState`, `useEffect`)
+- **Routing**: React Router
+- **Icons**: React Icons
+- **Styling**: Tailwind CSS
+- **Hosting**: Netlify
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+To run App Daily locally:
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/yourusername/app-daily.git
+   cd app-daily
+
+2. Install Dependencies: 
+    ```bash
+    npm install
+
+3. Start Development Server: 
+    ```bash
+    npm start
+
+## Developer
+
+- **Name**: Sultan Mohammad Ayman  
+- **Portfolio / GitHub**: [https://github.com/sm-ayman](https://github.com/sm-ayman)  
+- **Email**: sultanmdayman@gmail.com
