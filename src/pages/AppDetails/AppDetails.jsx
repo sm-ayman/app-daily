@@ -109,10 +109,10 @@ const AppDetails = () => {
           <ToastContainer />
         </div>
       </div>
-      {/* chart */}
-      <div className="mt-12 bg-white p-6 rounded-2xl shadow-sm">
+      {/* review-chart */}
+      <div className="mt-12  p-6 ">
         <h2 className="text-2xl font-bold text-[#392F5A] mb-6 text-center md:text-left">
-          App Review Chart
+          Ratings
         </h2>
 
         <ResponsiveContainer width="100%" height={300}>
@@ -149,6 +149,12 @@ const AppDetails = () => {
             />
           </BarChart>
         </ResponsiveContainer>
+      </div>
+      <div className="mt-10">
+        <h2 className="text-2xl font-bold text-[#392F5A] mb-6 text-center md:text-left">
+          Description
+        </h2>
+        <p>{app.description}</p>
       </div>
     </div>
   );
