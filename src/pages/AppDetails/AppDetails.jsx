@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { useParams } from "react-router";
 import useApp from "../../hooks/useApps";
 import { MdFileDownload } from "react-icons/md";
@@ -6,11 +6,22 @@ import starIcon from "../../assets/icon-ratings.png";
 import reviewIcon from "../../assets/icon-review.png";
 import AppNotFoundError from "../Errors/AppNotFoundError";
 import { ToastContainer, toast } from "react-toastify";
+import {
+  ResponsiveContainer,
+  BarChart,
+  Bar,
+  XAxis,
+  YAxis,
+  Tooltip,
+  CartesianGrid,
+} from "recharts";
 
 const AppDetails = () => {
   const { id } = useParams();
   const { apps } = useApp();
   const app = apps.find((a) => a.id === parseInt(id));
+
+  const [isInstalled, setIsInstalled] = useState(false);
 
   const formatDownloads = (num) => {
     if (num >= 1_000_000) {
@@ -28,6 +39,8 @@ const AppDetails = () => {
       autoClose: 3000,
       theme: "light",
     });
+
+    setIsInstalled(true);
   };
 
   if (!app) return <AppNotFoundError />;
@@ -77,16 +90,65 @@ const AppDetails = () => {
             </div>
           </div>
 
-          {/* Install Button */}
+          {/* install-btn */}
           <button
             onClick={() => installBtnHandler(app)}
-            className="relative overflow-hidden cursor-pointer mt-6 px-6 py-3 bg-green-500 text-white font-semibold rounded-lg shadow-md hover:shadow-xl transition transform hover:scale-105"
+            disabled={isInstalled}
+            className={`relative overflow-hidden cursor-pointer mt-6 px-6 py-3 font-semibold rounded-lg shadow-md transition transform hover:scale-105 
+              ${
+                isInstalled
+                  ? "bg-gray-400 cursor-not-allowed"
+                  : "bg-green-500 text-white hover:shadow-xl"
+              }`}
           >
-            Install Now ({app.size}MB)
-            <span className="absolute top-0 left-0 w-1/2 h-full bg-white opacity-20 transform -skew-x-12 animate-shine"></span>
+            {isInstalled ? "Installed" : `Install Now (${app.size}MB)`}
+            {!isInstalled && (
+              <span className="absolute top-0 left-0 w-1/2 h-full bg-white opacity-20 transform -skew-x-12 animate-shine"></span>
+            )}
           </button>
           <ToastContainer />
         </div>
+      </div>
+      {/* chart */}
+      <div className="mt-12 bg-white p-6 rounded-2xl shadow-sm">
+        <h2 className="text-2xl font-bold text-[#392F5A] mb-6 text-center md:text-left">
+          App Review Chart
+        </h2>
+
+        <ResponsiveContainer width="100%" height={300}>
+          <BarChart
+            layout="vertical"
+            data={app.ratings}
+            margin={{ top: 10, right: 20, left: 40, bottom: 0 }}
+          >
+            <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" />
+
+            {/* Y-axis now shows the rating names (1 star, 2 star...) */}
+            <YAxis
+              type="category"
+              dataKey="name"
+              tick={{ fill: "#4f46e5", fontSize: 14 }}
+              width={80}
+            />
+
+            {/* X-axis now shows the counts */}
+            <XAxis type="number" tick={{ fill: "#4f46e5", fontSize: 14 }} />
+
+            <Tooltip
+              contentStyle={{
+                backgroundColor: "#f9fafb",
+                borderRadius: "8px",
+                border: "1px solid #ddd",
+              }}
+            />
+            <Bar
+              dataKey="count"
+              fill="orange"
+              barSize={20}
+              radius={[0, 6, 6, 0]} // rounded right edges
+            />
+          </BarChart>
+        </ResponsiveContainer>
       </div>
     </div>
   );
