@@ -5,6 +5,7 @@ import { MdFileDownload } from "react-icons/md";
 import useApp from "../../hooks/useApps";
 import { Link } from "react-router";
 import AppNotFoundError from "../Errors/AppNotFoundError";
+import LoadingSpinner from "../../components/LoadingSpinner/LoadingSpinner";
 
 const Apps = () => {
   // const allApps = useLoaderData();
@@ -22,6 +23,8 @@ const Apps = () => {
     if (num >= 1_000) return (num / 1_000).toFixed(1) + "K";
     return num.toString();
   };
+
+  if (loading) return <LoadingSpinner></LoadingSpinner>;
 
   return (
     <div className="px-5 md:px-10">

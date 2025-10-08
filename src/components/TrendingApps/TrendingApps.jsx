@@ -4,6 +4,7 @@ import { IoMdTrendingUp } from "react-icons/io";
 import star from "../../assets/icon-ratings.png";
 import { MdFileDownload } from "react-icons/md";
 import useApp from "../../hooks/useApps";
+import LoadingSpinner from "../LoadingSpinner/LoadingSpinner";
 
 const TrendingApps = () => {
   const { apps, loading, error } = useApp();
@@ -20,6 +21,9 @@ const TrendingApps = () => {
       return num.toString();
     }
   };
+
+  if (loading) return <LoadingSpinner></LoadingSpinner>;
+  if (error) return <PageNotFoundError />;
 
   return (
     <div className="md:px-15 px-5">
