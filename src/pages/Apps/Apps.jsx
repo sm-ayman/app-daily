@@ -70,38 +70,58 @@ const Apps = () => {
         </label>
       </div>
 
-      {/* App Cards */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 cursor-pointer">
-        {searchedApps.map((app) => (
-          <div
-            key={app.id}
-            className="bg-base-100 shadow-lg rounded-2xl overflow-hidden 
-              transform transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:shadow-purple-200"
-          >
-            <div className="overflow-hidden">
-              <img
-                src={app.image}
-                alt={app.name}
-                className="w-full p-3 rounded-2xl transition-transform duration-700 hover:scale-110"
-              />
-            </div>
-            <div className="p-4">
-              <h2 className="font-semibold text-lg text-gray-800">
-                {app.title}
-              </h2>
-              <div className="flex justify-between mt-2 text-sm">
-                <span className="bg-green-100 px-2 py-1 rounded flex items-center gap-1 text-green-700 font-medium">
-                  <MdFileDownload /> {formatDownloads(app.downloads)}
-                </span>
-                <div className="bg-purple-100 px-2 py-1 rounded flex items-center gap-2 text-purple-700 font-medium">
-                  {app.ratingAvg}
-                  <img src={star} alt="star" className="h-4" />
+      {/* app-cards */}
+      {searchedApps.length > 0 ? (
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 cursor-pointer">
+          {searchedApps.map((app) => (
+            <div
+              key={app.id}
+              className="bg-base-100 shadow-lg rounded-2xl overflow-hidden 
+          transform transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:shadow-purple-200"
+            >
+              <div className="overflow-hidden">
+                <img
+                  src={app.image}
+                  alt={app.name}
+                  className="w-full p-3 rounded-2xl transition-transform duration-700 hover:scale-110"
+                />
+              </div>
+              <div className="p-4">
+                <h2 className="font-semibold text-lg text-gray-800">
+                  {app.title}
+                </h2>
+                <div className="flex justify-between mt-2 text-sm">
+                  <span className="bg-green-100 px-2 py-1 rounded flex items-center gap-1 text-green-700 font-medium">
+                    <MdFileDownload /> {formatDownloads(app.downloads)}
+                  </span>
+                  <div className="bg-purple-100 px-2 py-1 rounded flex items-center gap-2 text-purple-700 font-medium">
+                    {app.ratingAvg}
+                    <img src={star} alt="star" className="h-4" />
+                  </div>
                 </div>
               </div>
             </div>
+          ))}
+        </div>
+      ) : (
+        <div className="text-center py-20">
+          <h2 className="text-2xl font-semibold text-gray-500">
+            😕 No App Found
+          </h2>
+          <p className="text-gray-400 mt-2">
+            Try searching with a different name or keyword.
+          </p>
+          <div className="text-center">
+            <button
+              onClick={() => setSearch("")}
+              className="btn mt-10 text-white bg-gradient-to-r from-[#632EE3] to-[#9F62F2] 
+    hover:scale-105 transform transition duration-300 shadow-md hover:shadow-xl"
+            >
+              All Apps
+            </button>
           </div>
-        ))}
-      </div>
+        </div>
+      )}
     </div>
   );
 };
