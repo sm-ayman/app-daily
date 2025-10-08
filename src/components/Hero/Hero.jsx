@@ -7,26 +7,6 @@ import { FaDownload, FaStar, FaAppStore } from "react-icons/fa";
 import Stats from "../Stats/Stats";
 
 const Hero = () => {
-  const stats = [
-    {
-      icon: <FaDownload size={30} className="text-indigo-600" />,
-      title: "Total Downloads",
-      value: "29.6M",
-      desc: "21% more than last month",
-    },
-    {
-      icon: <FaStar size={30} className="text-indigo-600" />,
-      title: "Total Reviews",
-      value: "906K",
-      desc: "46% more than last month",
-    },
-    {
-      icon: <FaAppStore size={30} className="text-indigo-600" />,
-      title: "Active Apps",
-      value: "132+",
-      desc: "31 more will launch",
-    },
-  ];
   return (
     <div>
       <div className="text-center pt-32 pb-20 space-y-6">
