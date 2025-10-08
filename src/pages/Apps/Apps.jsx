@@ -1,0 +1,91 @@
+import React from "react";
+import { RiAppsFill } from "react-icons/ri";
+import { useLoaderData } from "react-router";
+import star from "../../assets/icon-ratings.png";
+import { MdFileDownload } from "react-icons/md";
+
+const Apps = () => {
+  const allApps = useLoaderData();
+  const formatDownloads = (num) => {
+    if (num >= 1_000_000) {
+      return (num / 1_000_000).toFixed(1) + "M";
+    } else if (num >= 1_000) {
+      return (num / 1_000).toFixed(1) + "K";
+    } else {
+      return num.toString();
+    }
+  };
+  return (
+    <div className="px-10">
+      <div className="text-center my-10 flex flex-col gap-3">
+        <h1 className="text-2xl flex items-center gap-2 justify-center">
+          <span className="text-[#392F5A] font-bold text-xl md:text-2xl">
+            Our All Applications
+          </span>
+          <RiAppsFill size={30} color="indigo" />
+        </h1>
+        <p className="text-gray-600">
+          Explore All Apps on the Market developed by us. We code for Millions
+        </p>
+      </div>
+      <div className="flex flex-col md:flex-row justify-between items-center gap-4 md:gap-0 my-5">
+        <h3 className="text-sm md:text-lg font-bold underline text-center md:text-left">
+          (<span>{allApps.length}</span>) Apps Found
+        </h3>
+
+        <label className="flex items-center gap-2 border-1 border-purple-500 rounded-full px-4 py-2 w-full md:w-72 focus-within:ring-2 focus-within:ring-purple-400 transition-all duration-300">
+          <svg
+            className="h-5 w-5 text-purple-500 opacity-70"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+          >
+            <g
+              strokeLinejoin="round"
+              strokeLinecap="round"
+              strokeWidth="2.5"
+              fill="none"
+              stroke="currentColor"
+            >
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </g>
+          </svg>
+          <input
+            type="search"
+            required
+            placeholder="Search Apps Here"
+            className="outline-none flex-1 bg-transparent text-purple-700 placeholder-purple-400 text-sm md:text-base"
+          />
+        </label>
+      </div>
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+        {allApps.map((trending) => (
+          <div
+            key={trending.id}
+            className="bg-base-100 shadow-xl rounded-2xl overflow-hidden"
+          >
+            <img
+              src={trending.image}
+              alt={trending.name}
+              className="w-full p-3 rounded-2xl"
+            />
+            <div className="p-4">
+              <h2 className="font-semibold text-lg">{trending.title}</h2>
+              <div className="flex justify-between mt-2 text-sm">
+                <span className="bg-green-100 px-2 py-1 rounded flex items-center gap-1">
+                  <MdFileDownload /> {formatDownloads(trending.downloads)}
+                </span>
+                <div className="bg-purple-100 px-2 py-1 rounded flex items-center gap-2">
+                  {trending.ratingAvg}
+                  <img src={star} alt="" className="h-4" />
+                </div>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+export default Apps;

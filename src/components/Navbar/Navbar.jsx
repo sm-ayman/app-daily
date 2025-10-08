@@ -42,7 +42,7 @@ const Navbar = () => {
   );
 
   return (
-    <div className="navbar bg-base-100 shadow-sm fixed top-0 left-0 right-0 z-50 px-4 md:py-3 md:px-15">
+    <div className="navbar bg-base-100 shadow-sm  px-4 md:py-3 md:px-15">
       <div className="navbar-start">
         <Link to="/" className="flex items-center gap-2">
           <img src={logo} alt="appDaily logo" className="h-10 md:h-12" />

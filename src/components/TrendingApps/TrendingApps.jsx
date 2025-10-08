@@ -1,5 +1,5 @@
 import React from "react";
-import { useLoaderData } from "react-router";
+import { Link, useLoaderData } from "react-router";
 import { IoMdTrendingUp } from "react-icons/io";
 import star from "../../assets/icon-ratings.png";
 import { MdFileDownload } from "react-icons/md";
@@ -7,7 +7,7 @@ import { MdFileDownload } from "react-icons/md";
 const TrendingApps = () => {
   const apps = useLoaderData();
   const trendingApps = apps.slice(0, 8);
-  console.log(trendingApps);
+//   console.log(trendingApps);
 
   const formatDownloads = (num) => {
     if (num >= 1_000_000) {
@@ -20,7 +20,7 @@ const TrendingApps = () => {
   };
 
   return (
-    <div className="md:px-15">
+    <div className="md:px-15 px-5">
       <div className="text-center my-10 flex flex-col gap-3">
         <h1 className="text-2xl flex items-center gap-2 justify-center">
           <span className="text-[#392F5A] font-bold text-xl md:text-2xl">
@@ -36,12 +36,12 @@ const TrendingApps = () => {
         {trendingApps.map((trending) => (
           <div
             key={trending.id}
-            className="bg-base-100 shadow-xl rounded-lg overflow-hidden"
+            className="bg-base-100 shadow-xl rounded-2xl overflow-hidden"
           >
             <img
               src={trending.image}
               alt={trending.name}
-              className="w-full p-3 rounded-lg"
+              className="w-full p-3 rounded-2xl"
             />
             <div className="p-4">
               <h2 className="font-semibold text-lg">{trending.title}</h2>
@@ -59,12 +59,13 @@ const TrendingApps = () => {
         ))}
       </div>
       <div className="text-center">
-        <button
+        <Link
+          to={"/apps"}
           className="btn mt-10 text-white bg-gradient-to-r from-[#632EE3] to-[#9F62F2] 
     hover:scale-105 transform transition duration-200"
         >
           See All Apps
-        </button>
+        </Link>
       </div>
     </div>
   );
