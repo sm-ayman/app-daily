@@ -7,7 +7,6 @@ import { MdFileDownload } from "react-icons/md";
 const TrendingApps = () => {
   const apps = useLoaderData();
   const trendingApps = apps.slice(0, 8);
-//   console.log(trendingApps);
 
   const formatDownloads = (num) => {
     if (num >= 1_000_000) {
@@ -21,6 +20,7 @@ const TrendingApps = () => {
 
   return (
     <div className="md:px-15 px-5">
+      {/* Header */}
       <div className="text-center my-10 flex flex-col gap-3">
         <h1 className="text-2xl flex items-center gap-2 justify-center">
           <span className="text-[#392F5A] font-bold text-xl md:text-2xl">
@@ -32,37 +32,46 @@ const TrendingApps = () => {
           Explore All Trending Apps on the Market developed by us
         </p>
       </div>
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+
+      {/* Cards */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 cursor-pointer">
         {trendingApps.map((trending) => (
           <div
             key={trending.id}
-            className="bg-base-100 shadow-xl rounded-2xl overflow-hidden"
+            className="bg-base-100 shadow-lg rounded-2xl overflow-hidden 
+            transform transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:shadow-purple-200"
           >
-            <img
-              src={trending.image}
-              alt={trending.name}
-              className="w-full p-3 rounded-2xl"
-            />
+            <div className="overflow-hidden">
+              <img
+                src={trending.image}
+                alt={trending.name}
+                className="w-full p-3 rounded-2xl transition-transform duration-700 hover:scale-110"
+              />
+            </div>
             <div className="p-4">
-              <h2 className="font-semibold text-lg">{trending.title}</h2>
+              <h2 className="font-semibold text-lg text-gray-800">
+                {trending.title}
+              </h2>
               <div className="flex justify-between mt-2 text-sm">
-                <span className="bg-green-100 px-2 py-1 rounded flex items-center gap-1">
+                <span className="bg-green-100 px-2 py-1 rounded flex items-center gap-1 text-green-700 font-medium">
                   <MdFileDownload /> {formatDownloads(trending.downloads)}
                 </span>
-                <div className="bg-purple-100 px-2 py-1 rounded flex items-center gap-2">
+                <div className="bg-purple-100 px-2 py-1 rounded flex items-center gap-2 text-purple-700 font-medium">
                   {trending.ratingAvg}
-                  <img src={star} alt="" className="h-4" />
+                  <img src={star} alt="star" className="h-4" />
                 </div>
               </div>
             </div>
           </div>
         ))}
       </div>
+
+      {/* Button */}
       <div className="text-center">
         <Link
           to={"/apps"}
           className="btn mt-10 text-white bg-gradient-to-r from-[#632EE3] to-[#9F62F2] 
-    hover:scale-105 transform transition duration-200"
+          hover:scale-105 transform transition duration-300 shadow-md hover:shadow-xl"
         >
           See All Apps
         </Link>

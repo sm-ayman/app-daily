@@ -6,17 +6,16 @@ import { MdFileDownload } from "react-icons/md";
 
 const Apps = () => {
   const allApps = useLoaderData();
+
   const formatDownloads = (num) => {
-    if (num >= 1_000_000) {
-      return (num / 1_000_000).toFixed(1) + "M";
-    } else if (num >= 1_000) {
-      return (num / 1_000).toFixed(1) + "K";
-    } else {
-      return num.toString();
-    }
+    if (num >= 1_000_000) return (num / 1_000_000).toFixed(1) + "M";
+    if (num >= 1_000) return (num / 1_000).toFixed(1) + "K";
+    return num.toString();
   };
+
   return (
-    <div className="px-10">
+    <div className="px-5 md:px-10">
+      {/* Header */}
       <div className="text-center my-10 flex flex-col gap-3">
         <h1 className="text-2xl flex items-center gap-2 justify-center">
           <span className="text-[#392F5A] font-bold text-xl md:text-2xl">
@@ -28,12 +27,14 @@ const Apps = () => {
           Explore All Apps on the Market developed by us. We code for Millions
         </p>
       </div>
+
+      {/* Top Section — Search + Count */}
       <div className="flex flex-col md:flex-row justify-between items-center gap-4 md:gap-0 my-5">
         <h3 className="text-sm md:text-lg font-bold underline text-center md:text-left">
           (<span>{allApps.length}</span>) Apps Found
         </h3>
 
-        <label className="flex items-center gap-2 border-1 border-purple-500 rounded-full px-4 py-2 w-full md:w-72 focus-within:ring-2 focus-within:ring-purple-400 transition-all duration-300">
+        <label className="flex items-center gap-2 border-2 border-purple-500 rounded-full px-4 py-2 w-full md:w-72 focus-within:ring-2 focus-within:ring-purple-400 transition-all duration-300">
           <svg
             className="h-5 w-5 text-purple-500 opacity-70"
             xmlns="http://www.w3.org/2000/svg"
@@ -58,26 +59,33 @@ const Apps = () => {
           />
         </label>
       </div>
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
-        {allApps.map((trending) => (
+
+      {/* App Cards */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 cursor-pointer">
+        {allApps.map((app) => (
           <div
-            key={trending.id}
-            className="bg-base-100 shadow-xl rounded-2xl overflow-hidden"
+            key={app.id}
+            className="bg-base-100 shadow-lg rounded-2xl overflow-hidden 
+              transform transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:shadow-purple-200"
           >
-            <img
-              src={trending.image}
-              alt={trending.name}
-              className="w-full p-3 rounded-2xl"
-            />
+            <div className="overflow-hidden">
+              <img
+                src={app.image}
+                alt={app.name}
+                className="w-full p-3 rounded-2xl transition-transform duration-700 hover:scale-110"
+              />
+            </div>
             <div className="p-4">
-              <h2 className="font-semibold text-lg">{trending.title}</h2>
+              <h2 className="font-semibold text-lg text-gray-800">
+                {app.title}
+              </h2>
               <div className="flex justify-between mt-2 text-sm">
-                <span className="bg-green-100 px-2 py-1 rounded flex items-center gap-1">
-                  <MdFileDownload /> {formatDownloads(trending.downloads)}
+                <span className="bg-green-100 px-2 py-1 rounded flex items-center gap-1 text-green-700 font-medium">
+                  <MdFileDownload /> {formatDownloads(app.downloads)}
                 </span>
-                <div className="bg-purple-100 px-2 py-1 rounded flex items-center gap-2">
-                  {trending.ratingAvg}
-                  <img src={star} alt="" className="h-4" />
+                <div className="bg-purple-100 px-2 py-1 rounded flex items-center gap-2 text-purple-700 font-medium">
+                  {app.ratingAvg}
+                  <img src={star} alt="star" className="h-4" />
                 </div>
               </div>
             </div>
