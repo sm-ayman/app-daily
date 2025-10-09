@@ -123,40 +123,43 @@ const AppDetails = () => {
           Ratings
         </h2>
 
-        <ResponsiveContainer width="100%" height={300}>
-          <BarChart
-            layout="vertical"
-            data={[...app.ratings].reverse()}
-            margin={{ top: 10, right: 20, left: 40, bottom: 0 }}
-          >
-            <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" />
-
-            {/* Y-axis now shows the rating names (1 star, 2 star...) */}
-            <YAxis
-              type="category"
-              dataKey="name"
-              tick={{ fill: "#4f46e5", fontSize: 14 }}
-              width={80}
-            />
-
-            {/* X-axis now shows the counts */}
-            <XAxis type="number" tick={{ fill: "#4f46e5", fontSize: 14 }} />
-
-            <Tooltip
-              contentStyle={{
-                backgroundColor: "#f9fafb",
-                borderRadius: "8px",
-                border: "1px solid #ddd",
-              }}
-            />
-            <Bar
-              dataKey="count"
-              fill="orange"
-              barSize={20}
-              radius={[0, 6, 6, 0]} // rounded right edges
-            />
-          </BarChart>
-        </ResponsiveContainer>
+        <div className="w-full">
+          <div className="h-[220px] sm:h-[300px] md:h-[350px]">
+            <ResponsiveContainer width="100%" height="100%">
+              <BarChart
+                layout="vertical"
+                data={[...app.ratings].reverse()}
+                margin={{ top: 10, right: 10, left: 10, bottom: 0 }}
+              >
+                <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" />
+                <YAxis
+                  type="category"
+                  dataKey="name"
+                  tick={{ fill: "#4f46e5", fontSize: 12 }}
+                  width={60}
+                />
+                <XAxis
+                  type="number"
+                  tick={{ fill: "#4f46e5", fontSize: 12 }}
+                  domain={[0, "dataMax + 10"]}
+                />
+                <Tooltip
+                  contentStyle={{
+                    backgroundColor: "#f9fafb",
+                    borderRadius: "8px",
+                    border: "1px solid #ddd",
+                  }}
+                />
+                <Bar
+                  dataKey="count"
+                  fill="#f59e0b"
+                  barSize={18}
+                  radius={[0, 6, 6, 0]}
+                />
+              </BarChart>
+            </ResponsiveContainer>
+          </div>
+        </div>
       </div>
       <div className="mt-10">
         <h2 className="text-2xl font-bold text-[#392F5A] mb-6 text-center md:text-left">
