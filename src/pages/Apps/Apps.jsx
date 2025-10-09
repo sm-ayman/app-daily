@@ -30,6 +30,7 @@ const Apps = () => {
 
   if (loading) return <LoadingSpinner></LoadingSpinner>;
   if (error) return <AppNotFoundError />;
+  
   return (
     <div className="px-5 md:px-10">
       {/* Header */}
@@ -83,7 +84,10 @@ const Apps = () => {
       {searchedApps.length > 0 ? (
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 cursor-pointer">
           {searchedApps.map((app) => (
-            <Link to={`/appDetails/${app.id}`}>
+            <Link
+              onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+              to={`/appDetails/${app.id}`}
+            >
               <div
                 key={app.id}
                 className="bg-base-100 shadow-lg rounded-2xl overflow-hidden 

@@ -44,7 +44,7 @@ const TrendingApps = () => {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 cursor-pointer">
         {trendingApps.map((trending) => (
-          <Link to={`/appDetails/${trending.id}`}>
+          <Link onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })} to={`/appDetails/${trending.id}`}>
             <div
               key={trending.id}
               className="bg-base-100 shadow-lg rounded-2xl overflow-hidden 
