@@ -99,7 +99,7 @@ const AppDetails = () => {
           </div>
 
           {/* install-btn */}
-          <div className="flex justify-center">
+          <div className="flex md:justify-start justify-center">
             <button
               onClick={() => installBtnHandler(app)}
               disabled={isInstalled}
