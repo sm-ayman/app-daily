@@ -99,26 +99,28 @@ const AppDetails = () => {
           </div>
 
           {/* install-btn */}
-          <button
-            onClick={() => installBtnHandler(app)}
-            disabled={isInstalled}
-            className={`relative overflow-hidden cursor-pointer mt-6 px-6 py-3 font-semibold rounded-lg shadow-md transition transform hover:scale-105 
-              ${
-                isInstalled
-                  ? "bg-gray-400 cursor-not-allowed"
-                  : "bg-green-500 text-white hover:shadow-xl"
-              }`}
-          >
-            {isInstalled ? "Installed" : `Install Now (${app.size}MB)`}
-            {!isInstalled && (
-              <span className="absolute top-0 left-0 w-1/2 h-full bg-white opacity-20 transform -skew-x-12 animate-shine"></span>
-            )}
-          </button>
+          <div className="flex justify-center">
+            <button
+              onClick={() => installBtnHandler(app)}
+              disabled={isInstalled}
+              className={`relative overflow-hidden cursor-pointer mt-6 px-6 py-3 font-semibold rounded-lg shadow-md transition transform hover:scale-105 
+      ${
+        isInstalled
+          ? "bg-gray-400 cursor-not-allowed"
+          : "bg-green-500 text-white hover:shadow-xl"
+      }`}
+            >
+              {isInstalled ? "Installed" : `Install Now (${app.size}MB)`}
+              {!isInstalled && (
+                <span className="absolute top-0 left-0 w-1/2 h-full bg-white opacity-20 transform -skew-x-12 animate-shine"></span>
+              )}
+            </button>
+          </div>
           <ToastContainer />
         </div>
       </div>
       {/* review-chart */}
-      <div className="mt-12  p-6 ">
+      <div className="mt-12">
         <h2 className="text-2xl font-bold text-[#392F5A] mb-6 text-center md:text-left">
           Ratings
         </h2>
